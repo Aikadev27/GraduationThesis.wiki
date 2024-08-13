@@ -1,0 +1,18 @@
+
+NextJS document: [[https://nextjs.org/docs|]]
+
+NestJS coument: [[https://docs.nestjs.com/|]]
+
+FonAwesomeIcon: [[https://fontawesome.com/icons|]]
+
+Color Palletes: [[https://coolors.co/|]]
+
+Axios: [[https://www.npmjs.com/package/axios|]]
+
+TailwindCSS: [[https://tailwindcss.com/docs/installation|]]
+
+Redux - ReduxToolkit: [[https://redux-toolkit.js.org/introduction/getting-started|]]
+
+Firebase Documents: [[https://firebase.google.com/docs|]]
+
+NestJS CORS: [[https://docs.nestjs.com/security/cors|]]
